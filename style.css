@@ -1,0 +1,33 @@
+#box{
+    background-color: blue;
+    color: white;
+}
+.heading {
+    color: red;
+}
+button{
+    background-color: green;
+}
+p{
+    text-align: center;
+}
+H1{
+    text-align: center;
+    text-decoration: underline;
+    
+}
+a{
+    text-decoration: none;
+}
+#one{
+    font-size: 30px;
+    line-height: 23px;
+    text-transform: capitalize;
+}
+    
+#two{
+    font-size: 50px;
+}
+#three{
+    ]font-size: 1px;
+}
